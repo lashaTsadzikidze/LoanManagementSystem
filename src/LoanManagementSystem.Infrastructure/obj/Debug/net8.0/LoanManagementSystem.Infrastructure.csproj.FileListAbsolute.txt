@@ -1,0 +1,15 @@
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\bin\Debug\net8.0\LoanManagementSystem.Infrastructure.deps.json
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\bin\Debug\net8.0\LoanManagementSystem.Infrastructure.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\bin\Debug\net8.0\LoanManagementSystem.Infrastructure.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\bin\Debug\net8.0\LoanManagementSystem.Domain.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\bin\Debug\net8.0\LoanManagementSystem.Domain.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.csproj.AssemblyReference.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.AssemblyInfoInputs.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.AssemblyInfo.cs
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanMana.393185F0.Up2Date
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\refint\LoanManagementSystem.Infrastructure.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\LoanManagementSystem.Infrastructure.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Infrastructure\obj\Debug\net8.0\ref\LoanManagementSystem.Infrastructure.dll

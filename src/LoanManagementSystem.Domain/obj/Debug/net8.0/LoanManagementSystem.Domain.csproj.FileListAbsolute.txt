@@ -1,0 +1,11 @@
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\bin\Debug\net8.0\LoanManagementSystem.Domain.deps.json
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\bin\Debug\net8.0\LoanManagementSystem.Domain.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\bin\Debug\net8.0\LoanManagementSystem.Domain.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\LoanManagementSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\LoanManagementSystem.Domain.AssemblyInfoInputs.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\LoanManagementSystem.Domain.AssemblyInfo.cs
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\LoanManagementSystem.Domain.csproj.CoreCompileInputs.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\LoanManagementSystem.Domain.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\refint\LoanManagementSystem.Domain.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\LoanManagementSystem.Domain.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Domain\obj\Debug\net8.0\ref\LoanManagementSystem.Domain.dll

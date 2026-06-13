@@ -1,0 +1,15 @@
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Application.deps.json
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Application.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Application.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Domain.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Domain.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.csproj.AssemblyReference.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.AssemblyInfoInputs.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.AssemblyInfo.cs
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.csproj.CoreCompileInputs.cache
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanMana.A4A499FA.Up2Date
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\refint\LoanManagementSystem.Application.dll
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.pdb
+D:\Desktop\LoanManagementSystem\src\LoanManagementSystem.Application\obj\Debug\net8.0\ref\LoanManagementSystem.Application.dll
